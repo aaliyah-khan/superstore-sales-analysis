@@ -65,7 +65,7 @@ Within Texas, the **Binders** sub-category lost 14,705.12 on sales of 9,042.64, 
 |---|---|
 | `Superstore_Sales_Analysis.sql` | SQL queries for exploration and analysis |
 | `Superstore_Sales_Analysis_Dashboard.pdf` | Power BI dashboard |
-| `Superstore_Sales_Analysis_Portfolio_Report.pdf` | Project documentation and findings |
+| `Superstore_Sales_Analysis_Report.pdf` | Project documentation and findings |
 
 ## How to Run the SQL Script
 
