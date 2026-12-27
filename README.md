@@ -67,6 +67,12 @@ Within Texas, the **Binders** sub-category lost 14,705.12 on sales of 9,042.64, 
 | `Superstore_Sales_Analysis_Dashboard.pdf` | Power BI dashboard |
 | `Superstore_Sales_Analysis_Report.pdf` | Project documentation and findings |
 
+## Dashboard Preview
+
+![Superstore Sales Dashboard](dashboard-preview.png)
+
+[View Full Dashboard](Superstore_Sales_Analysis_Dashboard.pdf)
+
 ## How to Run the SQL Script
 
 1. Replace `path/to/orders.csv` with the location of your CSV file.
