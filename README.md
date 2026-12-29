@@ -53,11 +53,20 @@ Furniture's profit margin is far lower than that of the other two categories.
 
 Within Texas, the **Binders** sub-category lost 14,705.12 on sales of 9,042.64, which makes it a key area for further investigation.
 
+### Furniture Sub-categories
+
+Tables (-8.53% margin) and Bookcases (-3.15% margin) made losses.
+
+### Discount and Profit
+
+Discount levels from 0% to 20% were profitable overall, while every level from 30% upward made a loss. This is an association, not proof that discounts caused the losses.
+
 ## Recommendations
 
+- First, review pricing and discounts for Tables and Bookcases.
+- Review discounts of 30% and above.
 - Review pricing and discounts on Texas Binders.
 - Investigate what is driving the rest of the Texas losses.
-- Examine Furniture sub-categories and products with low or negative profit.
 
 ## Project Files
 
@@ -81,5 +90,5 @@ Within Texas, the **Binders** sub-category lost 14,705.12 on sales of 9,042.64, 
 
 ## Limitations
 
-- The analysis uses a sample dataset that includes some future-dated records, so findings may not reflect real business conditions.
+- The analysis uses a sample dataset with dates up to December 2026, so findings may not reflect real business conditions.
 - The observed relationships do not prove cause and effect.
